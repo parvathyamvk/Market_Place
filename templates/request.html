@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Item</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="heading-container">
+            <h1 class="hh1">Campus Marketplace</h1>
+        </div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="sell.html">Sell</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="/logout">Logout</a></li>
+        </ul>
+    </nav>
+
+    <h2>Request an Item</h2>
+    <form method="POST" action="/request">
+        <input type="text" name="item_name" placeholder="Item Needed" required>
+        <button type="submit">Submit Request</button>
+    </form>
+</body>
+</html>
